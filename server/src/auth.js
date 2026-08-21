@@ -1,0 +1,6 @@
+import crypto from 'node:crypto';
+const secret = process.env.TOKEN_SECRET || 'pulse-demo-secret-change-in-production';
+export function hash(password, salt = crypto.randomBytes(16).toString('hex')) { return new Promise((resolve, reject) => crypto.scrypt(password, salt, 64, (err, key) => err ? reject(err) : resolve(`${salt}:${key.toString('hex')}`))); }
+export async function verify(password, stored) { const [salt, key] = stored.split(':'); return crypto.timingSafeEqual(Buffer.from((await hash(password, salt)).split(':')[1], 'hex'), Buffer.from(key, 'hex')); }
+export function token(userId) { const payload = Buffer.from(JSON.stringify({ userId, exp: Date.now() + 1000 * 60 * 60 * 24 * 7 })).toString('base64url'); return `${payload}.${crypto.createHmac('sha256', secret).update(payload).digest('base64url')}`; }
+export function parseToken(value) { try { const [payload, signature] = value.split('.'); const expected = crypto.createHmac('sha256', secret).update(payload).digest('base64url'); if (!crypto.timingSafeEqual(Buffer.from(signature), Buffer.from(expected))) return null; const data = JSON.parse(Buffer.from(payload, 'base64url').toString()); return data.exp > Date.now() ? data.userId : null; } catch { return null; } }

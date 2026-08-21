@@ -1,0 +1,9 @@
+{
+  "name": "pulse-collab",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install:all": "npm install --cache .npm-cache && npm install --prefix server --cache .npm-cache && npm install --prefix client --cache .npm-cache"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}

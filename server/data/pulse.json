@@ -1,0 +1,116 @@
+{
+  "users": [
+    {
+      "id": "d5366fe4-f57a-4c38-beb3-04c378100697",
+      "name": "Deb",
+      "email": "deb@gmail.com",
+      "passwordHash": "168af3af24aa8fd475fdc862532df066:cdf42a15b177eb5201d9a8214617c77e6d47b8b830b6e9f8f822f96804d47485d51ed885fac0406dac7208b03a52d2d3e5979be6034fa33992ebe76fcff3f0a6",
+      "createdAt": "2026-08-21T07:30:19.535Z"
+    },
+    {
+      "id": "c699ac27-88ec-48ef-a22a-03295d823b2b",
+      "name": "Aru",
+      "email": "aru@gmail.com",
+      "passwordHash": "14735a06aa0999174d762362632aeed7:50f0349e31e9f0a4e25cef919f2c2ff844124e8b05a0f42cffb19ebe3c416d12439743bf4be88c25f9753f54a42ee19418cc44d9cf33a80b6e77d9fbc28a07c1",
+      "createdAt": "2026-08-21T07:33:37.137Z",
+      "lastWorkspaceId": "279e79c2-c8f2-4d9d-9cd3-531767e8831b"
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "279e79c2-c8f2-4d9d-9cd3-531767e8831b",
+      "name": "Deb's workspace",
+      "inviteCode": "CEC605",
+      "ownerId": "d5366fe4-f57a-4c38-beb3-04c378100697",
+      "memberIds": [
+        "d5366fe4-f57a-4c38-beb3-04c378100697",
+        "c699ac27-88ec-48ef-a22a-03295d823b2b"
+      ]
+    },
+    {
+      "id": "43fc1057-7734-4514-a40a-1281fd1fbd90",
+      "name": "Aru's workspace",
+      "inviteCode": "A021FB",
+      "ownerId": "c699ac27-88ec-48ef-a22a-03295d823b2b",
+      "memberIds": [
+        "c699ac27-88ec-48ef-a22a-03295d823b2b"
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "9130c5c5-86aa-4bb3-886f-15812f10719d",
+      "workspaceId": "279e79c2-c8f2-4d9d-9cd3-531767e8831b",
+      "name": "announcements",
+      "topic": "Company-wide announcements and work-based matters",
+      "createdBy": "d5366fe4-f57a-4c38-beb3-04c378100697"
+    },
+    {
+      "id": "6d02b676-ece7-4b58-94bd-b1f61000f704",
+      "workspaceId": "279e79c2-c8f2-4d9d-9cd3-531767e8831b",
+      "name": "project-nova",
+      "topic": "Ideas, feedback, and product planning",
+      "createdBy": "d5366fe4-f57a-4c38-beb3-04c378100697"
+    },
+    {
+      "id": "aaa47fb3-cfca-434c-9ff7-9df269ea77f9",
+      "workspaceId": "279e79c2-c8f2-4d9d-9cd3-531767e8831b",
+      "name": "team-lounge",
+      "topic": "A place for non-work chat",
+      "createdBy": "d5366fe4-f57a-4c38-beb3-04c378100697"
+    },
+    {
+      "id": "86ee5fa8-210e-4240-8d6c-2ca512d85be8",
+      "workspaceId": "43fc1057-7734-4514-a40a-1281fd1fbd90",
+      "name": "announcements",
+      "topic": "Company-wide announcements and work-based matters",
+      "createdBy": "c699ac27-88ec-48ef-a22a-03295d823b2b"
+    },
+    {
+      "id": "00b43a01-8061-4e0e-ae7d-eccb9741f189",
+      "workspaceId": "43fc1057-7734-4514-a40a-1281fd1fbd90",
+      "name": "project-nova",
+      "topic": "Ideas, feedback, and product planning",
+      "createdBy": "c699ac27-88ec-48ef-a22a-03295d823b2b"
+    },
+    {
+      "id": "8e7bc9bb-76a9-457f-baec-38c929cc7833",
+      "workspaceId": "43fc1057-7734-4514-a40a-1281fd1fbd90",
+      "name": "team-lounge",
+      "topic": "A place for non-work chat",
+      "createdBy": "c699ac27-88ec-48ef-a22a-03295d823b2b"
+    },
+    {
+      "id": "457198c3-b2cb-45b1-9e27-e06e0dbe51ce",
+      "workspaceId": "279e79c2-c8f2-4d9d-9cd3-531767e8831b",
+      "name": "design-studio",
+      "topic": "Visual direction, UX feedback, and design reviews",
+      "createdBy": "d5366fe4-f57a-4c38-beb3-04c378100697"
+    },
+    {
+      "id": "006d33f1-b468-4144-bc1e-086d6c2748ef",
+      "workspaceId": "43fc1057-7734-4514-a40a-1281fd1fbd90",
+      "name": "design-studio",
+      "topic": "Visual direction, UX feedback, and design reviews",
+      "createdBy": "c699ac27-88ec-48ef-a22a-03295d823b2b"
+    }
+  ],
+  "messages": [
+    {
+      "id": "1c72c8ec-d99b-4941-b1c4-1b0fb4375f97",
+      "channelId": "9130c5c5-86aa-4bb3-886f-15812f10719d",
+      "userId": "c699ac27-88ec-48ef-a22a-03295d823b2b",
+      "author": "Aru",
+      "body": "hello",
+      "createdAt": "2026-08-21T07:34:00.237Z"
+    },
+    {
+      "id": "814b9ac4-db86-49a9-8bb1-cb495061c53b",
+      "channelId": "9130c5c5-86aa-4bb3-886f-15812f10719d",
+      "userId": "d5366fe4-f57a-4c38-beb3-04c378100697",
+      "author": "Deb",
+      "body": "who are you",
+      "createdAt": "2026-08-21T07:34:06.889Z"
+    }
+  ]
+}
